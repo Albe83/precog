@@ -5,7 +5,7 @@ description = "Canonical Pydantic wire models for the Precog Execution API."
 readme = "README.md"
 requires-python = ">=3.12"
 license = { text = "MIT" }
-dependencies = ["pydantic>=2.7"]
+dependencies = ["pydantic>=2.14.4"]
 
 [project.urls]
 Repository = "https://github.com/Albe83/precog"
