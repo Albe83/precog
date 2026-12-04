@@ -13,7 +13,7 @@ classifiers = [
     "Topic :: Scientific/Engineering :: Artificial Intelligence",
 ]
 dependencies = [
-    "fastapi>=0.115",
+    "fastapi>=0.165.0",
     "uvicorn[standard]>=0.53.0",
     "pydantic>=2.7",
     "pydantic-settings>=2.4",
